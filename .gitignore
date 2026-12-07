@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+data_split/
+models/
+results/
+demo/
+*.joblib
+*.parquet
+*_pcap_ISCX.csv
+.DS_Store
